@@ -1,0 +1,241 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Terms of Service — RedNote Downloader</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#FF2442',
+        'success': '#006860',
+        'on-success': '#FFFFFF',
+        'success-container': '#B2FFF5',
+        'on-success-container': '#00201D',
+        'light-primary': '#BB0028',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#FFEDEB',
+        'light-on-primary-container': '#680012',
+        'light-secondary': '#AF2D36',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFE1E0',
+        'light-on-secondary-container': '#690012',
+        'light-tertiary': '#006860',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#B2FFF5',
+        'light-on-tertiary-container': '#00201D',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFFFFF',
+        'light-on-background': '#1C1414',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#F5EDED',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FFF8F7',
+        'light-surface-container': '#FFF0EF',
+        'light-surface-container-high': '#FFE9E8',
+        'light-surface-container-highest': '#FDDAD9',
+        'light-on-surface': '#1C1414',
+        'light-surface-variant': '#F9ECEB',
+        'light-on-surface-variant': '#5E3F3E',
+        'light-outline': '#926E6D',
+        'light-outline-variant': '#E8D5D4',
+        'light-inverse-surface': '#291716',
+        'light-inverse-on-surface': '#FFEDEB',
+        'light-inverse-primary': '#FFB3B1',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#FFB3B1',
+        'dark-on-primary': '#680012',
+        'dark-primary-container': '#92001D',
+        'dark-on-primary-container': '#FFDAD8',
+        'dark-secondary': '#FFB3B1',
+        'dark-on-secondary': '#680012',
+        'dark-secondary-container': '#8E1121',
+        'dark-on-secondary-container': '#FFDAD8',
+        'dark-tertiary': '#69D8CD',
+        'dark-on-tertiary': '#003733',
+        'dark-tertiary-container': '#00504A',
+        'dark-on-tertiary-container': '#B2FFF5',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#1A0D0D',
+        'dark-on-background': '#FDDAD9',
+        'dark-surface': '#1A0D0D',
+        'dark-surface-dim': '#140909',
+        'dark-surface-bright': '#392524',
+        'dark-surface-container-lowest': '#140909',
+        'dark-surface-container-low': '#241313',
+        'dark-surface-container': '#2E1A1A',
+        'dark-surface-container-high': '#392524',
+        'dark-surface-container-highest': '#452F2F',
+        'dark-on-surface': '#FDDAD9',
+        'dark-surface-variant': '#452F2F',
+        'dark-on-surface-variant': '#E8BCBB',
+        'dark-outline': '#AE8786',
+        'dark-outline-variant': '#5E3F3E',
+        'dark-inverse-surface': '#FDDAD9',
+        'dark-inverse-on-surface': '#291716',
+        'dark-inverse-primary': '#BB0028',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Mulish"', 'sans-serif'],
+        'headline': ['"Mulish"', 'sans-serif'],
+        'title': ['"Mulish"', 'sans-serif'],
+        'body': ['"Radio Canada Big"', 'sans-serif'],
+        'label': ['"Radio Canada Big"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.75px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Mulish:wght@700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Radio+Canada+Big:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-background text-light-on-background font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Shared Header -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+        <a href="../rednote-home/RedNoteHome.html" class="flex items-center gap-2.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded-md">
+          <span class="w-9 h-9 rounded-md bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">video_file</span>
+          </span>
+          <span data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">RedNote Downloader</span>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-6">
+          <a href="../rednote-home/RedNoteHome.html#how-it-works" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">How It Works</a>
+          <a href="../rednote-home/RedNoteHome.html#features" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Features</a>
+          <a href="../rednote-home/RedNoteHome.html#faq" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">FAQ</a>
+        </nav>
+
+        <div class="flex items-center gap-2">
+          <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface-variant font-label text-label-sm">
+            <span class="w-2 h-2 rounded-full bg-success" aria-hidden="true"></span>
+            <span data-design-text-token="label-sm">API Ready</span>
+          </span>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 py-12 sm:py-16 px-4 sm:px-6">
+      <article class="max-w-3xl mx-auto flex flex-col gap-8">
+        <header class="flex flex-col gap-2 pb-6 border-b border-light-outline-variant">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">Last updated: December 23, 2026</span>
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile sm:text-headline-lg text-light-on-surface">
+            Terms of Service
+          </h1>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant">
+            Acceptable use guidelines, copyright responsibility, and platform access boundaries.
+          </p>
+        </header>
+
+        <section class="flex flex-col gap-3">
+          <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">1. Permitted Use</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+            RedNote Downloader is provided for personal archival of publicly accessible RedNote (Xiaohongshu) posts where you have permission or legal right to download the content.
+          </p>
+        </section>
+
+        <section class="flex flex-col gap-3">
+          <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">2. Copyright &amp; Creator Rights</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+            All video, audio, and image rights remain with the original creators and copyright holders. You may not redistribute, monetize, or re-upload downloaded media without explicit authorization from the rights owner.
+          </p>
+        </section>
+
+        <section class="flex flex-col gap-3">
+          <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">3. Technical &amp; Platform Limitations</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+            This service does not bypass authentication, private post restrictions, or technical access controls. If Xiaohongshu restricts or changes public page availability, extraction may be unavailable.
+          </p>
+        </section>
+      </article>
+    </main>
+
+    <!-- Shared Footer -->
+    <footer class="bg-light-surface border-t border-light-outline-variant py-8 px-4 sm:px-6">
+      <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+          RedNote Downloader — Independent utility. Not affiliated with Xiaohongshu.
+        </p>
+        <div class="flex items-center gap-6">
+          <a href="../rednote-privacy/PrivacyPolicy.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Privacy Policy</a>
+          <a href="../rednote-terms/TermsOfService.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-primary">Terms of Service</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+
+</body></html>
